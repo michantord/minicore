@@ -7,6 +7,11 @@ rango de fechas, aplicando la **tarifa por kg** según la zona de entrega.
 El objetivo no es un CRUD ni instalar un framework, sino mostrar cómo se
 organiza la responsabilidad en **Model · View · Controller**.
 
+- **MVC utilizado:** patrón MVC implementado en **React + TypeScript** (capas
+  separadas en `models/`, `controllers/` y `views/`).
+- 🎥 **Video explicativo:** _<!-- PEGAR LINK DE LOOM/YOUTUBE AQUÍ -->_
+- 🌐 **Proyecto deployado:** _<!-- PEGAR LINK DE VERCEL AQUÍ -->_
+
 ## Stack
 
 | Capa       | Tecnología                          |
