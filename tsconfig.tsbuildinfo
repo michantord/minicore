@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/controllers/enviocontroller.ts","./src/models/repositories.ts","./src/models/seed.ts","./src/models/types.ts","./src/views/rangofechasform.tsx","./src/views/resultadostabla.tsx","./src/views/format.ts"],"version":"5.9.3"}
