@@ -33,8 +33,7 @@ https://github.com/michantord/minicore
 - Video de referencia 2: `https://youtube.com/...`
 
 ### 🌐 4. Proyecto deployado
-<!-- PEGAR LINK DE VERCEL — debe abrir directo en la pantalla del filtro de fechas -->
-`https://minicore-....vercel.app`
+https://minicore-six.vercel.app
 
 ### 📩 5. Información de contacto
 - Correo institucional: **michelle.reyes.delgado@udla.edu.ec**

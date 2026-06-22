@@ -24,3 +24,6 @@ pnpm-debug.log*
 .idea/
 .DS_Store
 *.local
+
+# Artefactos de entrega (no versionar)
+Entrega_MiniCore_MVC.pdf
