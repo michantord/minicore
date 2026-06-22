@@ -14,8 +14,7 @@ total por repartidor, aplicando la tarifa por kg según la zona de entrega.
 ---
 
 ### 📹 1. Video explicativo
-<!-- PEGAR LINK PÚBLICO DE LOOM O YOUTUBE -->
-`https://...`
+Minicore MVC — React y TypeScript: https://youtu.be/z8TfhU6ihrA
 
 ### 💻 2. Repositorio GitHub
 https://github.com/michantord/minicore
@@ -28,9 +27,8 @@ https://github.com/michantord/minicore
 - Patrón MVC (referencia conceptual, MDN): https://developer.mozilla.org/en-US/docs/Glossary/MVC
 
 **Videos / tutoriales de referencia que me sirvieron:**
-<!-- PEGAR 1 o 2 LINKS DE LOS TUTORIALES QUE REALMENTE USASTE -->
-- Video de referencia 1: `https://youtube.com/...`
-- Video de referencia 2: `https://youtube.com/...`
+- Video de referencia 1: https://youtu.be/gmqgs79oqQ4
+- Video de referencia 2: https://youtu.be/Tmdg-jjoTGw
 
 ### 🌐 4. Proyecto deployado
 https://minicore-six.vercel.app

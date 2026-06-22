@@ -9,7 +9,7 @@ organiza la responsabilidad en **Model · View · Controller**.
 
 - **MVC utilizado:** patrón MVC implementado en **React + TypeScript** (capas
   separadas en `models/`, `controllers/` y `views/`).
-- 🎥 **Video explicativo:** _<!-- PEGAR LINK DE YOUTUBE AQUÍ -->_
+- 🎥 **Video explicativo:** https://youtu.be/z8TfhU6ihrA
 - 🌐 **Proyecto deployado:** https://minicore-six.vercel.app
 
 ## Stack
